@@ -33,7 +33,29 @@ class MainActivity : AppCompatActivity() {
         btnXoa.setOnClickListener { xoa_2231() }
     }
 
-    fun tinhPhi_2231(){}
+    fun tinhPhi_2231(){
+        val ten = edtTenHang.text.toString().chuanHoaHang_2231()
+        val kg = edtSoKg.text.toString().trim().toIntOrNull()
+
+        if(ten.length !in 2..30){
+            baoLoi("ten 2-30 ki tu", edtTenHang)
+            return
+        }
+        if (kg == null || kg !in 1..15){
+            baoLoi("kg 1-15",edtSoKg)
+            return
+        }
+        edtTenHang.error = null
+        edtSoKg.error = null
+        dem ++
+        val ma = QuyTacShip_2231.taoMaDon_2231(dem)
+        val phi = QuyTacShip_2231.tinhPhi_2231(kg, rbNhanh.isChecked)
+        donCuoi_2231 = DonHang(ma, ten,kg, phi)
+        donCuoi_2231?.let {
+            txtKetQua.text = "${it.tenHang_2231}-${it.soKg_2231}-${it.phiShip_2231}d"
+            txtMaDon.text = it.maDon_2231
+        }
+    }
     private fun baoLoi(msg: String, edt: EditText){
         donCuoi_2231 = null
         txtKetQua.text = "Loi: $msg"
