@@ -1,19 +1,57 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:id="@+id/main"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    android:orientation="vertical">
 
     <TextView
+        android:id="@+id/txtSinhVien"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Hello World!"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
-
-</androidx.constraintlayout.widget.ConstraintLayout>
+        android:text="Cao Pham Nhat Quang - 2415053122231"
+         />
+    <EditText
+        android:id="@+id/edtTenHang"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ten hang (2-30)"/>
+    <EditText
+        android:id="@+id/edtSpKh"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="So kg (1-15)"/>
+    <RadioGroup
+        android:id="@+id/rgLoai"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <RadioButton
+            android:id="@+id/rbThuong"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="Thuong (10k)"/>
+        <RadioButton
+            android:id="@+id/rbNhanh"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nhanh (15k)"/>
+    </RadioGroup>
+    <Button
+        android:id="@+id/btnTinhPhi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tinh phi"/>
+    <Button
+        android:id="@+id/btnXoa"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Xoa"/>
+    <TextView
+        android:id="@+id/txtKetQua"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <TextView
+        android:id="@+id/txtMaDon"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>
