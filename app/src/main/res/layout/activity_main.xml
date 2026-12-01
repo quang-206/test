@@ -16,7 +16,7 @@
         android:layout_height="wrap_content"
         android:hint="Ten hang (2-30)"/>
     <EditText
-        android:id="@+id/edtSpKh"
+        android:id="@+id/edtSoKg"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:hint="So kg (1-15)"/>
